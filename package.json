@@ -1,0 +1,19 @@
+{
+  "name": "melhorzynsystem",
+  "version": "0.1.0",
+  "description": "MelhorzynSystem - A custom bare-metal x86 operating system with futuristic design",
+  "scripts": {
+    "build": "ts-node tools/build.ts",
+    "clean": "ts-node tools/clean.ts",
+    "run": "ts-node tools/run.ts",
+    "debug": "ts-node tools/debug.ts",
+    "create-iso": "ts-node tools/create-iso.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  },
+  "author": "MelhorzynSystem Team",
+  "license": "MIT"
+}

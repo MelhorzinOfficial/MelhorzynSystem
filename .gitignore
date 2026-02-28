@@ -1,0 +1,9 @@
+node_modules/
+build/
+iso/
+dist/
+*.o
+*.bin
+*.iso
+*.img
+.gdbinit
